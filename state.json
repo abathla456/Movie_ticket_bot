@@ -1,3 +1,7 @@
 {
-  "available": false
+  "available": false,
+  "notified_dates": {
+    "20261218": 1797379115
+  },
+  "checked_at": 1797379115
 }
