@@ -1,13 +1,12 @@
 {
-  "movie": "Ramayana",
-  "language": "Hindi",
+  "movie": "Dune: Part Three (IMAX 2D)",
+  "language": "English",
   "venue_codes": [
-    "INPR",
-    "INTO"
+    "PVWW"
   ],
-  "start_date": "2026-11-16",
+  "start_date": "2026-12-18",
   "window_days": 7,
-  "url_template": "https://in.bookmyshow.com/movies/chennai/ramayana/buytickets/ET00523158/{date}",
+  "url_template": "https://in.bookmyshow.com/movies/bengaluru/dune-part-three-imax-2d/buytickets/ET00526290/{date}",
   "min_date_references": 10,
   "request_timeout": 60
 }
