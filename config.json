@@ -4,7 +4,7 @@
   "venue_codes": [
     "PVWW"
   ],
-  "start_date": "2026-12-18",
+  "start_date": "2026-12-19",
   "window_days": 1,
   "url_template": "https://in.bookmyshow.com/movies/bengaluru/dune-part-three-imax-2d/buytickets/ET00526290/{date}",
   "min_date_references": 10,
